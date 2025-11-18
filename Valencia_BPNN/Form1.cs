@@ -21,14 +21,15 @@ namespace Valencia_BPNN
 
         private void createBPNN_btn_Click(object sender, EventArgs e)
         {
-            neuralNetwork = new NeuralNet(4, 1, 1); 
+            neuralNetwork = new NeuralNet(4, 100, 1); 
         }
 
         private void train_btn_Click(object sender, EventArgs e)
-       
+      
         {
-            for (int i = 0; i < 100; i++)
+            for (int i = 0; i < 200; i++)
             {
+                neuralNetwork.setInputs(0, 0.0);
                 neuralNetwork.setInputs(1, 0.0);
                 neuralNetwork.setInputs(2, 0.0);
                 neuralNetwork.setInputs(3, 0.0);
